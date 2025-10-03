@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import com.jfoenix.controls.JFXComboBox?>
+<?import com.jfoenix.controls.JFXTextField?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="615.0" prefWidth="1221.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.restaurentControler.restaurantFormControler">
+   <children>
+      <Label alignment="CENTER" layoutX="306.0" layoutY="44.0" prefHeight="80.0" prefWidth="565.0" text="Na Sewana Restaurant ">
+         <font>
+            <Font name="Calibri Light" size="45.0" />
+         </font>
+      </Label>
+      <Label layoutX="32.0" layoutY="166.0" prefHeight="18.0" prefWidth="91.0" text="Item  Code">
+         <font>
+            <Font name="Calibri Light" size="16.0" />
+         </font>
+      </Label>
+      <JFXComboBox fx:id="ComboItemCode" layoutX="145.0" layoutY="163.0" onAction="#ComboBoxOnAction" prefWidth="188.0" />
+      <Label layoutX="543.0" layoutY="165.0" prefHeight="18.0" prefWidth="91.0" text="Qyt">
+         <font>
+            <Font name="Calibri Light" size="16.0" />
+         </font>
+      </Label>
+      <JFXTextField fx:id="txtFilldQty" alignment="CENTER" layoutX="583.0" layoutY="159.0" onKeyTyped="#qytTaype" prefHeight="26.0" prefWidth="102.0">
+         <font>
+            <Font size="14.0" />
+         </font></JFXTextField>
+      <Label layoutX="710.0" layoutY="165.0" prefHeight="18.0" prefWidth="91.0" text="Description">
+         <font>
+            <Font name="Calibri Light" size="16.0" />
+         </font>
+      </Label>
+      <JFXTextField fx:id="txtFeildDES" alignment="CENTER" layoutX="801.0" layoutY="161.0" prefHeight="26.0" prefWidth="175.0">
+         <font>
+            <Font size="14.0" />
+         </font></JFXTextField>
+      <Label layoutX="999.0" layoutY="168.0" prefHeight="18.0" prefWidth="77.0" text="Price">
+         <font>
+            <Font name="Calibri Light" size="16.0" />
+         </font>
+      </Label>
+      <JFXTextField fx:id="txtPrice" alignment="CENTER" layoutX="1063.0" layoutY="164.0" prefHeight="26.0" prefWidth="137.0">
+         <font>
+            <Font size="14.0" />
+         </font></JFXTextField>
+      <TableView fx:id="tableRest" layoutX="151.0" layoutY="286.0" prefHeight="182.0" prefWidth="919.0">
+        <columns>
+          <TableColumn fx:id="columItem" prefWidth="219.2000274658203" text="Item  Code" />
+          <TableColumn fx:id="columQuty" prefWidth="136.79995727539062" text="Qyt" />
+            <TableColumn fx:id="coiumDesc" prefWidth="254.4000244140625" text="Description" />
+            <TableColumn fx:id="columPrice" prefWidth="143.20001220703125" text="Price" />
+            <TableColumn fx:id="columDate" prefWidth="164.7999267578125" text="Date" />
+        </columns>
+      </TableView>
+      <JFXButton fx:id="btnPint" layoutX="78.0" layoutY="527.0" onAction="#PrintBil" prefHeight="30.0" prefWidth="119.0" text="Print Bill" />
+      <JFXButton fx:id="btnClear" layoutX="249.0" layoutY="527.0" onAction="#Clear" prefHeight="30.0" prefWidth="119.0" text="Clear" />
+      <JFXButton fx:id="btnDelete" layoutX="414.0" layoutY="527.0" onAction="#Delete" prefHeight="30.0" prefWidth="119.0" text="Delete" />
+      <JFXButton fx:id="btnADD" layoutX="368.0" layoutY="162.0" onAction="#AddONAction" prefHeight="30.0" prefWidth="119.0" text="ADD" />
+      <Label layoutX="862.0" layoutY="533.0" prefHeight="18.0" prefWidth="91.0" text="Total Price  :">
+         <font>
+            <Font name="Calibri Light" size="16.0" />
+         </font>
+      </Label>
+      <Label fx:id="LabelTotal" layoutX="999.0" layoutY="533.0" prefHeight="18.0" prefWidth="91.0">
+         <font>
+            <Font name="Calibri Light" size="16.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>
